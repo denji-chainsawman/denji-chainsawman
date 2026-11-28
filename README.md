@@ -1,5 +1,5 @@
 ![imagen alt](https://github.com/denji-chainsawman/denji-chainsawman/blob/33e17bb4571cb709c09549cc33b3368cc8f9a23d/07b6fc83da790686f42ed5bfe91c7ec2.jpg)
-
+![imagen alt](https://github.com/denji-chainsawman/denji-chainsawman/blob/dd8102c4798b196df710a698ecfe9be077963fcf/bf3f8700a74ad6f8f28cf9a43ef92c15.jpg)
 <!--
 **denji-chainsawman/denji-chainsawman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
